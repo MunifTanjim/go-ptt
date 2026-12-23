@@ -1329,10 +1329,12 @@ var handlers = []handler{
 	//     }
 	// });
 	{
-		Field:     "codec",
-		Pattern:   regexp.MustCompile(`(?i)\b[xh][-. ]?26[45]`),
-		Transform: to_lowercase(),
-		Remove:    true,
+		// GO: also match a codec glued to the channel layout, like `5.1x264`
+		Field:      "codec",
+		Pattern:    regexp.MustCompile(`(?i)(?:\b|[12567][. ][01])([xh][-. ]?26[45])`),
+		Transform:  to_lowercase(),
+		Remove:     true,
+		MatchGroup: 1,
 	},
 	{
 		Field:        "codec",

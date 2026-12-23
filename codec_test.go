@@ -22,6 +22,8 @@ func TestCodec(t *testing.T) {
 		{"hevc10", "[naiyas] Fate Stay Night - Unlimited Blade Works Movie [BD 1080P HEVC10 QAACx2 Dual Audio]", "hevc"},
 		{"skip 264 from episode number", "[DB]_Bleach_264_[012073FE].avi", ""},
 		{"skip 265 from episode number", "[DB]_Bleach_265_[B4A04EC9].avi", ""},
+		{"x264 glued to 5.1", "The.Lion.King.1994.720p.BluRay.DD5.1x264-DON", "x264"},
+		{"x264 glued to spaced 5 1", "Brooklyn 2015 720p BRRip DD5 1x264-REMO", "x264"},
 	} {
 		t.Run(tc.name, func(t *testing.T) {
 			result := Parse(tc.ttitle)

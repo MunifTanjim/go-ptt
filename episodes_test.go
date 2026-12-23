@@ -303,5 +303,13 @@ func TestEpisodes(t *testing.T) {
 	// GO
 	testAssertSeasonsAndEpisodes([]tcSeasonsAndEpisodes{
 		{"", "One Punch Man (2019) - S02 - E01 à E12 - [WEB-DL][1080p][Multiple Subtitle][x264][Intégrale Saison 02]", []int{2}, intRange(1, 12)},
+		{"", "The.Lion.King.1994.720p.BluRay.DD5.1x264-DON", nil, nil},
+		{"", "Brooklyn 2015 720p BRRip DD5 1x264-REMO", nil, nil},
+		{"", "Movie.2019.1080p.WEB-DL.DDP5.1x265-GRP", nil, nil},
+		{"", "Movie.2019.1080p.WEB-DL.AAC2.0x264-GRP", nil, nil},
+		{"", "Movie.2019.1080p.BluRay.DTS.7.1x265-GRP", nil, nil},
+		{"", "Show.1x26.HDTV", []int{1}, []int{26}},
+		{"", "Show.1x264.720p", []int{1}, []int{264}},
+		{"", "Show.5x10.720p.x264", []int{5}, []int{10}},
 	})
 }
